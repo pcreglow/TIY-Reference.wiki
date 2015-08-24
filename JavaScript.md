@@ -6,3 +6,5 @@
 
 [JavaScript Book](http://javascriptbook.com/)
 
+[JavaScript Garden](https://bonsaiden.github.io/JavaScript-Garden/)
+
