@@ -7,3 +7,5 @@
 [Instagram and Do It Simple First](http://www.fastcompany.com/3047642/tech-forecast/do-the-simple-thing-first-the-engineering-behind-instagram)
 
 [Front-End Five](https://frontendfive.codeschool.com/)
+
+[Flexibits](https://flexibits.com/fantastical)
