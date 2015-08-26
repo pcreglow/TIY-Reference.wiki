@@ -2,3 +2,6 @@
 
 [TodoMVC with Angular](https://www.youtube.com/watch?v=FSOiVprDdj0)
 
+[Angular Routing - UI Router](https://scotch.io/tutorials/angular-routing-using-ui-router)
+
+[Why UI Router?](http://www.funnyant.com/angularjs-ui-router/)
