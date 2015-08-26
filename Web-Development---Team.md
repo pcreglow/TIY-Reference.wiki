@@ -9,3 +9,7 @@
 [Front-End Five](https://frontendfive.codeschool.com/)
 
 [Flexibits](https://flexibits.com/fantastical)
+
+[Alison Miller](http://alisonelizabeth.github.io/)
+
+[Kelley Rose TIY](http://blog.theironyard.com/2015/08/11/from-marketing-to-front-end-web-developmentutm_sourcelinkedinutm_mediumpromoted-postutm_campaignatlanta/) [Kelley Rose Blog](https://medium.com/@kelleyannerose)
