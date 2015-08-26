@@ -1,0 +1,29 @@
+[Tech job out of reach?](http://skillcrush.com/2015/07/23/get-a-tech-job-just-out-of-reach/)
+
+[When should I start looking?](http://learntocodewith.me/advice/first-job/)
+
+[Where should I start learning?](http://learntocodewith.me/advice/not-tech-savvy/)
+
+[Python or Ruby?](http://learntocodewith.me/advice/python-or-ruby/)
+
+[Resume for a career in code](https://www.codeschool.com/blog/2015/08/04/making-the-switch-resume-tips-for-a-career-in-code/)
+
+[Tips for job seekers](http://blog.teamtreehouse.com/session-jack-tips-job-seekers)
+
+[7 Good Habits For Developers](http://blog.teamtreehouse.com/7-good-developer-habits-wish-id-developed-sooner)
+
+[Become a great JS developer](http://blog.ustunozgur.com/javascript/programming/books/videos/2015/06/17/how_to_be_a_great_javascript_software_developer.html)
+
+[Learn Django](http://blog.teamtreehouse.com/choose-django)
+
+[Ultimate Guide to Freelance](http://www.joyceakiko.com/ultimate-guide-2015/)
+
+[Which language first?](http://carlcheo.com/startcoding)
+
+[Why learning code is so damn hard](http://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)
+
+[10 TED Talks for Programmers](http://blog.devbootcamp.com/2013/2013-02-25-10-must-watch-ted-talks-for-all-aspiring-programmers/)
+
+[]()
+
+[]()
