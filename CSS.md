@@ -38,8 +38,12 @@
 
 [CSS Author](http://www.cssauthor.com/resource/)
 
-[]()
+[27 Apps for Designers](http://www.fastcodesign.com/3047706/27-apps-designers-cant-live-without?utm_source)
 
-[]()
+[35 Books for Designers](http://www.fastcodesign.com/3047814/35-books-every-designer-should-read)
 
-[]()
+[32 Designer Productivity Tips](http://www.fastcodesign.com/3048065/32-productivity-tips-from-the-worlds-top-designers?utm_source)
+
+[Web Design is Dead](http://mashable.com/2015/07/06/why-web-design-dead/)
+
+[Front End Dilema](https://css-tricks.com/the-front-end-developers-dilemma/)
