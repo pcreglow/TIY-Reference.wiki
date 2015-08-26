@@ -49,3 +49,7 @@
 [Front End Dilema](https://css-tricks.com/the-front-end-developers-dilemma/)
 
 [Start Bootstrap](http://startbootstrap.com/template-overviews/landing-page/)
+
+[CSS Selectors](https://css-tricks.com/how-css-selectors-work/)
+
+[Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
