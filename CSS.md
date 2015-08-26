@@ -6,3 +6,40 @@
 
 [Browser Support - Responsive Images](http://www.html5rocks.com/en/tutorials/responsive/picture-element/)
 
+[17 Tools for CSS Developers](http://codecondo.com/useful-frameworks-and-tools-for-css-developers/)
+
+[Design for Mobile Devices](http://www.smashingmagazine.com/2013/04/build-fast-loading-mobile-website/)
+
+[Unicode Table](http://unicode-table.com/en/)
+
+[Zocial - Social Media](http://zocial.smcllns.com/)
+
+[Font Awesome](http://fortawesome.github.io/Font-Awesome/)
+
+[We Love Icon Fonts](http://weloveiconfonts.com/)
+
+[Responsive Design](http://responsivewebdesign.com/#begin)
+
+[A Book Apart](http://abookapart.com/)
+
+[Grunt Article](https://24ways.org/2013/grunt-is-not-weird-and-hard/)
+
+[Grunt Responsive Images](https://github.com/andismith/grunt-responsive-images)
+
+[5 Free Apps - Web Design](http://www.fastcompany.com/3049487/app-economy/5-free-apps-for-designing-your-next-website)
+
+[Pixabay](https://pixabay.com/)
+
+[Launch List](http://lite.launchlist.net/)
+
+[Bootply](http://www.bootply.com/)
+
+[Moqups](https://moqups.com/)
+
+[CSS Author](http://www.cssauthor.com/resource/)
+
+[]()
+
+[]()
+
+[]()
