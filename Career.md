@@ -26,3 +26,4 @@
 
 [Learn to Code for Free](http://learntocodewith.me/posts/code-for-free/)
 
+[15 Questions for Freelancers](http://www.fastcompany.com/3049903/hit-the-ground-running/ask-yourself-these-15-questions-before-becoming-a-full-time-freelance)
