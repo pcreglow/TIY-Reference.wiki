@@ -24,6 +24,5 @@
 
 [10 TED Talks for Programmers](http://blog.devbootcamp.com/2013/2013-02-25-10-must-watch-ted-talks-for-all-aspiring-programmers/)
 
-[]()
+[Learn to Code for Free](http://learntocodewith.me/posts/code-for-free/)
 
-[]()
