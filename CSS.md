@@ -47,3 +47,5 @@
 [Web Design is Dead](http://mashable.com/2015/07/06/why-web-design-dead/)
 
 [Front End Dilema](https://css-tricks.com/the-front-end-developers-dilemma/)
+
+[Start Bootstrap](http://startbootstrap.com/template-overviews/landing-page/)
