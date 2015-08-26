@@ -9,3 +9,5 @@
 [JavaScript Garden](https://bonsaiden.github.io/JavaScript-Garden/)
 
 [React.js](http://reactfordesigners.com/labs/reactjs-introduction-for-people-who-know-just-enough-jquery-to-get-by/)
+
+[Sergio Cruz](https://blog.sergiocruz.me/)
