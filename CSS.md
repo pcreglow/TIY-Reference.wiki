@@ -1,5 +1,21 @@
 [Picturefill](http://scottjehl.github.io/picturefill/)
 
+[CSS Zen Garden](http://csszengarden.com/)
+
+[Responsive Web Design](http://blog.teamtreehouse.com/beginners-guide-to-responsive-web-design) [2014 Update](http://blog.teamtreehouse.com/modern-field-guide-responsive-web-design)
+
+[Multi-Device Pattern](http://www.lukew.com/ff/entry.asp?1514) [Mobile First](http://www.lukew.com/ff/entry.asp?933)
+
+[Future Friendly](http://futurefriendlyweb.com/index.html)
+
+[Media Queries](http://mediaqueri.es/)
+
+[Pixel Union](https://www.pixelunion.net/)
+
+[Responsive Resources](http://bradfrost.github.io/this-is-responsive/resources.html)
+
+[A to Z CSS](http://atozcss.com/)
+
 [Srcset and sizes](http://ericportis.com/posts/2014/srcset-sizes/)
 
 [High DPI Images](http://www.html5rocks.com/en/mobile/high-dpi/)
