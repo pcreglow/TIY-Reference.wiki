@@ -1,4 +1,3 @@
-[A to Z CSS](http://atozcss.com/)
 
 [Gulp Book](http://david.nowinsky.net/gulp-book/)
 
@@ -13,8 +12,6 @@
 [License](http://choosealicense.com/)
 
 [Code Combat](http://codecombat.com/)
-
-[Responsive Resources](http://bradfrost.github.io/this-is-responsive/resources.html)
 
 [Karma Runner](http://karma-runner.github.io/0.12/index.html)
 
