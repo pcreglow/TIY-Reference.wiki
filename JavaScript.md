@@ -1,5 +1,7 @@
 [JSON - What it is](http://www.copterlabs.com/blog/json-what-it-is-how-it-works-how-to-use-it/)
 
+[JSON Validator](http://jsonlint.com/)
+
 [You Don't Know JS](https://github.com/getify/You-Dont-Know-JS)
 
 [NodeSchool](http://nodeschool.io/#workshoppers)
