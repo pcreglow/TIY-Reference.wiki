@@ -1,5 +1,7 @@
 [Picturefill](http://scottjehl.github.io/picturefill/)
 
+[CSS Transitions](http://www.kirupa.com/html5/css_transitions_cheatsheet.htm)
+
 [Gulp for Beginners](https://css-tricks.com/gulp-for-beginners/)
 
 [CSS - Web Platform](https://docs.webplatform.org/wiki/css)
