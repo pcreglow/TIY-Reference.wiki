@@ -3,3 +3,5 @@
 [GitHub Pages](https://www.thinkful.com/learn/a-guide-to-using-github-pages/)
 
 [Commit Messages](http://chris.beams.io/posts/git-commit/)
+
+[Automated Workflow](http://automateyourworkflow.com/)
