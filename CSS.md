@@ -1,3 +1,5 @@
+[Visual Formatting Model](http://www.w3.org/TR/CSS21/visuren.html#visual-model-intro)
+
 [Picturefill](http://scottjehl.github.io/picturefill/)
 
 [Background Image Shapes](https://css-tricks.com/background-image-shapes/)
