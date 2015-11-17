@@ -1,3 +1,9 @@
+[CSS Reset](http://cssreset.com/)
+
+[Brad Frost - Mobile First Design](http://bradfrost.com/blog/web/mobile-first-responsive-web-design/)
+
+[Zurb - Mobile First](http://zurb.com/word/mobile-first)
+
 [Visual Formatting Model](http://www.w3.org/TR/CSS21/visuren.html#visual-model-intro)
 
 [Picturefill](http://scottjehl.github.io/picturefill/)
