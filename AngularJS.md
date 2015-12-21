@@ -7,3 +7,5 @@
 [Angular Routing - UI Router](https://scotch.io/tutorials/angular-routing-using-ui-router)
 
 [Why UI Router?](http://www.funnyant.com/angularjs-ui-router/)
+
+[Angular 2.0 Articles](http://www.syntaxsuccess.com/angular-2-articles)
