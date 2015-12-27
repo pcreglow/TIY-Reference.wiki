@@ -1,5 +1,7 @@
 [ECMA Script Testing](http://test262.ecmascript.org/#)
 
+[50 Best Websites - Learning JavaScript](http://www.codeconquest.com/blog/top-50-websites-to-learn-javascript/)
+
 [10 Common JavaScript Mistakes](http://www.toptal.com/javascript/10-most-common-javascript-mistakes#explore-just-tried-devs-now)
 
 [JSON - What it is](http://www.copterlabs.com/blog/json-what-it-is-how-it-works-how-to-use-it/)
