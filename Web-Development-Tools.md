@@ -2,6 +2,8 @@
 
 [26 Websites to Learn New Skills](http://entrepreneurs.about.com/od/New-and-Noteworthy/fl/The-26-Best-Websites-to-Learn-Incredibly-Useful-New-Skills.htm)
 
+[Magic Layout](https://www.script-tutorials.com/demos/484/demo.html)
+
 [Webflow](https://webflow.com/)
 
 [HTML Templates](http://www.creativebloq.com/html5/best-free-html5-templates-111518002)
