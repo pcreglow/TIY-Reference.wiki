@@ -1,1 +1,15 @@
 [Top 10 Web Development Blogs](http://jobsearchtech.about.com/od/education/fl/Top-10-Web-Development-Blogs-to-Level-Up-Your-Skills.htm)
+
+[26 Websites to Learn New Skills](http://entrepreneurs.about.com/od/New-and-Noteworthy/fl/The-26-Best-Websites-to-Learn-Incredibly-Useful-New-Skills.htm)
+
+[10 Clean Code Techniques](http://www.codingdojo.com/blog/clean-code-techniques/)
+
+[Heatmapping Tools](http://effinamazing.com/blog/how-to-choose-a-heatmapping-tool-for-your-website/)
+
+[Workmanship Manual](http://workmanship.io/)
+
+[Responsive Data Tables](http://exisweb.net/responsive-table-plugins-and-patterns)
+
+[Python](https://www.python.org/)
+
+[django](https://www.djangoproject.com/)
