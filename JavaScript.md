@@ -1,5 +1,7 @@
 [ECMA Script Testing](http://test262.ecmascript.org/#)
 
+[2015 JS Resources](http://speckyboy.com/2015/12/13/javascript-resources-2015/)
+
 [50 Best Websites - Learning JavaScript](http://www.codeconquest.com/blog/top-50-websites-to-learn-javascript/)
 
 [10 Common JavaScript Mistakes](http://www.toptal.com/javascript/10-most-common-javascript-mistakes#explore-just-tried-devs-now)
