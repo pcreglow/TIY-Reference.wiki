@@ -2,6 +2,8 @@
 
 [Designing a Landing Page](http://www.verse-co.com/journal/2015/11/30/designing-a-landing-page-from-planning-to-execution?ref=webdesignernews.com)
 
+[Designmodo](http://designmodo.com/)
+
 [15 Best Landing Page Examples](http://blog.hubspot.com/marketing/landing-page-examples-list)
 
 [Design Mobile First](http://deep.design/mobile-first/)
