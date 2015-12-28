@@ -1,5 +1,7 @@
 [Top 10 Web Development Blogs](http://jobsearchtech.about.com/od/education/fl/Top-10-Web-Development-Blogs-to-Level-Up-Your-Skills.htm)
 
+[StudentHackers Devpost Report](http://studenthackers.devpost.com/)
+
 [26 Websites to Learn New Skills](http://entrepreneurs.about.com/od/New-and-Noteworthy/fl/The-26-Best-Websites-to-Learn-Incredibly-Useful-New-Skills.htm)
 
 [Magic Layout](https://www.script-tutorials.com/demos/484/demo.html)
