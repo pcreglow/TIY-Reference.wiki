@@ -1,5 +1,13 @@
 [Tech job out of reach?](http://skillcrush.com/2015/07/23/get-a-tech-job-just-out-of-reach/)
 
+[Learning Data Science](https://www.springboard.com/)
+
+[Open Hatch](https://openhatch.org/#)
+
+[The Trick To Coding Interviews](http://insights.dice.com/2015/11/06/the-trick-to-coding-interview-questions/)
+
+[24 Essential Portfolio Tips](http://skillcrush.com/2015/10/27/24-essential-portfolio-tips-for-new-techies/)
+
 [10 UX portfolios done right](http://www.creativebloq.com/ux/product-portfolios-61412126)
 
 [TED Talks for Business](http://www.inc.com/laura-garnett/forget-business-school-just-watch-these-10-ted-talks.html?cid=cp01002fastco)
