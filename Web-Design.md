@@ -1,3 +1,23 @@
 [Hardboiled Web Design](https://stuffandnonsense.co.uk/buy/hardboiledwebdesign)
 
 [Designing a Landing Page](http://www.verse-co.com/journal/2015/11/30/designing-a-landing-page-from-planning-to-execution?ref=webdesignernews.com)
+
+[15 Best Landing Page Examples](http://blog.hubspot.com/marketing/landing-page-examples-list)
+
+[Design Mobile First](http://deep.design/mobile-first/)
+
+[Designing Footers](http://www.vandelaydesign.com/designing-website-footers/)
+
+[Brad Frost Design](http://bradfrost.com/)
+
+[Aaron Gustafson Design](https://www.aaron-gustafson.com/)
+
+[What Makes An Effective Landing Page](http://blog.teamtreehouse.com/what-makes-an-effective-landing-page)
+
+[Breakpoints in Responsive Design](http://blog.invisionapp.com/why-you-shouldnt-ignore-the-bigger-breakpoints-in-responsive-web-design/)
+
+[Responsive Navigation Samples](http://navnav.co/)
+
+[]()
+
+[]()
