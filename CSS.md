@@ -1,5 +1,7 @@
 [CSS Reset](http://cssreset.com/)
 
+[CSS Positioning](https://scotch.io/bar-talk/5-things-you-might-not-know-about-the-css-positioning-types)
+
 [Brad Frost - Mobile First Design](http://bradfrost.com/blog/web/mobile-first-responsive-web-design/)
 
 [Zurb - Mobile First](http://zurb.com/word/mobile-first)
