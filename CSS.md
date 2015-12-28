@@ -1,5 +1,7 @@
 [CSS Reset](http://cssreset.com/)
 
+[Media Queries: max-width & min-width](http://www.the-haystack.com/2015/12/23/choosing-between-min-and-max-width/)
+
 [Web Platform CSS](https://docs.webplatform.org/wiki/css)
 
 [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
