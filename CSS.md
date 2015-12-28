@@ -1,5 +1,27 @@
 [CSS Reset](http://cssreset.com/)
 
+[Web Platform CSS](https://docs.webplatform.org/wiki/css)
+
+[A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+[Full Page Background Images In CSS](http://blog.teamtreehouse.com/quick-tip-full-page-background-images-in-css)
+
+[CSS Positioning 101](http://alistapart.com/article/css-positioning-101)
+
+[CSS Tricks Position](https://css-tricks.com/almanac/properties/p/position/)
+
+[Z-Index](http://philipwalton.com/articles/what-no-one-told-you-about-z-index/)
+
+[CSS Tricks Z-Index](https://css-tricks.com/almanac/properties/z/z-index/)
+
+[CSS Transform Part 1](https://css-tricks.com/almanac/properties/t/transform/) [Part 2](http://learn.shayhowe.com/advanced-html-css/css-transforms/)
+
+[Flexbox Layouts](https://davidwalsh.name/flexbox-layouts)
+
+[Flexbox's Best Kept Secret](https://medium.com/@samserif/flexbox-s-best-kept-secret-bd3d892826b6#.5d6hp5h5c)
+
+[Flexbox Resources](https://css-tricks.com/some-great-flexbox-links-lately/)
+
 [CSS Positioning](https://scotch.io/bar-talk/5-things-you-might-not-know-about-the-css-positioning-types)
 
 [Brad Frost - Mobile First Design](http://bradfrost.com/blog/web/mobile-first-responsive-web-design/)
