@@ -4,6 +4,8 @@
 
 [Webflow](https://webflow.com/)
 
+[HTML Templates](http://www.creativebloq.com/html5/best-free-html5-templates-111518002)
+
 [ihatetomatoes](https://ihatetomatoes.net/)
 
 [10 Clean Code Techniques](http://www.codingdojo.com/blog/clean-code-techniques/)
