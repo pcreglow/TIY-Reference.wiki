@@ -1,5 +1,7 @@
 [Hardboiled Web Design](https://stuffandnonsense.co.uk/buy/hardboiledwebdesign)
 
+[10 Home Page Mistakes](http://mysiteauditor.com/blog/10-horrible-home-page-mistakes/)
+
 [Designing a Landing Page](http://www.verse-co.com/journal/2015/11/30/designing-a-landing-page-from-planning-to-execution?ref=webdesignernews.com)
 
 [Designmodo](http://designmodo.com/)
