@@ -2,6 +2,12 @@
 
 [StudentHackers Devpost Report](http://studenthackers.devpost.com/)
 
+[David Rogers Blog](http://al-the-x.tumblr.com/)
+
+[Foundation 5](http://www.hongkiat.com/blog/building-website-foundation-5/)
+
+[Toptal Freelance](http://www.toptal.com/web)
+
 [26 Websites to Learn New Skills](http://entrepreneurs.about.com/od/New-and-Noteworthy/fl/The-26-Best-Websites-to-Learn-Incredibly-Useful-New-Skills.htm)
 
 [Magic Layout](https://www.script-tutorials.com/demos/484/demo.html)
