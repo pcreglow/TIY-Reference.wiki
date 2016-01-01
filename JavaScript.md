@@ -1,5 +1,9 @@
 [ECMA Script Testing](http://test262.ecmascript.org/#)
 
+[Ember.js](http://emberjs.com/)
+
+[Choosing the right JS MVC Framework](http://www.hongkiat.com/blog/choosing-right-javascript-mvc-framework/)
+
 [Vanilla JS](http://vanilla-js.com/)
 
 [12 Rules for Professional JS](https://medium.com/@housecor/12-rules-for-professional-javascript-in-2015-f158e7d3f0fc?imm_mid=0d9f9d&cmp=em-web-na-na-newsltr_20151007#.wv0g8ti29)
