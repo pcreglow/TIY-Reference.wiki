@@ -2,6 +2,8 @@
 
 [ScrollReveal](https://scrollrevealjs.org/)
 
+[Parallax Demo](http://davegamache.com/parallax/)
+
 [Scrolling Web Design](http://designmodo.com/scrolling-web-design/)
 
 [Skrollr Cheat Sheet](https://ihatetomatoes.net/skrollr-cheatsheet/)
