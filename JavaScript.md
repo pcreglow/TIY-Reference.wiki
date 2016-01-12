@@ -1,5 +1,7 @@
 [ECMA Script Testing](http://test262.ecmascript.org/#)
 
+[JS Closures](http://renderedtext.com/blog/2015/11/18/closures-are-not-magic/)
+
 [Ember.js](http://emberjs.com/)
 
 [Choosing the right JS MVC Framework](http://www.hongkiat.com/blog/choosing-right-javascript-mvc-framework/)
