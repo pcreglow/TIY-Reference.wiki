@@ -2,6 +2,8 @@
 
 [Learning Data Science](https://www.springboard.com/)
 
+[Freelance Mistakes](http://contently.net/2016/01/14/resources/10-mistakes-might-ruin-freelancing-career/)
+
 [Open Hatch](https://openhatch.org/#)
 
 [The Trick To Coding Interviews](http://insights.dice.com/2015/11/06/the-trick-to-coding-interview-questions/)
