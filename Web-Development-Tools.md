@@ -2,6 +2,8 @@
 
 [Gulp for Beginners](https://css-tricks.com/gulp-for-beginners/)
 
+[5 Simple Steps](http://www.fivesimplesteps.com/collections/books)
+
 [Learn HTML & CSS](http://learn.shayhowe.com/)
 
 [StudentHackers Devpost Report](http://studenthackers.devpost.com/)
