@@ -2,6 +2,8 @@
 
 [Learning Data Science](https://www.springboard.com/)
 
+[Sample Tech Resumes](http://insights.dice.com/dices-library-of-free-sample-resumes/)
+
 [Freelance Mistakes](http://contently.net/2016/01/14/resources/10-mistakes-might-ruin-freelancing-career/)
 
 [Open Hatch](https://openhatch.org/#)
