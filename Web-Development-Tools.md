@@ -2,6 +2,8 @@
 
 [Gulp for Beginners](https://css-tricks.com/gulp-for-beginners/)
 
+[Programming for Beginners](http://www.programmingforbeginnersbook.com/blog/when_you_know_the_basics_but_you_still_cant_code/)
+
 [5 Simple Steps](http://www.fivesimplesteps.com/collections/books)
 
 [Learn HTML & CSS](http://learn.shayhowe.com/)
