@@ -1,5 +1,7 @@
 [CSS Reset](http://cssreset.com/)
 
+[CSS Best Practices](http://benmyhre.net/blog/css-best-practices-find/)
+
 [Flexbox Froggy](http://flexboxfroggy.com/)
 
 [Media Queries: max-width & min-width](http://www.the-haystack.com/2015/12/23/choosing-between-min-and-max-width/)
