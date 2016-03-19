@@ -1,5 +1,7 @@
 [Top 10 Web Development Blogs](http://jobsearchtech.about.com/od/education/fl/Top-10-Web-Development-Blogs-to-Level-Up-Your-Skills.htm)
 
+[Wes Bos](http://wesbos.com/)
+
 [Gulp for Beginners](https://css-tricks.com/gulp-for-beginners/)
 
 [FreeCodeCamp Blog](https://medium.freecodecamp.com/)
